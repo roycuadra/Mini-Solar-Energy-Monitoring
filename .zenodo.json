@@ -1,0 +1,31 @@
+{
+  "title": "IoT-Based Mini Solar Energy Monitoring System",
+  "upload_type": "software",
+  "description": "<p><strong>IoT-Based Mini Solar Energy Monitoring System v0.1.0</strong></p><p>Initial experimental software release for open-source distribution, technical reference, educational applications, and renewable energy research.</p><p><strong>System Overview</strong></p><p>An ESP8266-based energy monitoring prototype integrating the INA226 electrical measurement sensor and DS1302 real-time clock for local acquisition, processing, and visualization of solar energy parameters.</p><p><strong>Features</strong></p><ul><li>ESP8266 NodeMCU architecture</li><li>INA226 voltage and current measurement</li><li>Instantaneous power calculation</li><li>Cumulative energy monitoring in Wh and kWh</li><li>Exponential moving average and signal filtering</li><li>Real-time WebSocket communication</li><li>Embedded browser-based monitoring dashboard</li><li>Historical measurement visualization</li><li>Hourly maximum power recording</li><li>DS1302 real-time clock integration</li><li>Automatic daily peak value reset</li><li>EEPROM-based energy persistence</li><li>Zero-current calibration controls</li><li>Browser-based RTC synchronization</li><li>Energy and peak value reset controls</li><li>Standalone wireless access point</li><li>Captive portal support</li><li>Light and dark interface modes</li><li>Circuit diagram and hardware documentation</li><li>Standardized academic citation metadata</li></ul><p><strong>Intended Applications</strong></p><ul><li>Experimental solar energy monitoring</li><li>Renewable energy research</li><li>Embedded electrical measurement systems</li><li>Small-scale photovoltaic monitoring</li><li>IoT research and development</li><li>Energy consumption analysis</li><li>Educational electronics and prototyping</li></ul><p><strong>Development Status</strong></p><p>Experimental prototype under active development. Further calibration, hardware optimization, and performance evaluation are planned for subsequent releases.</p><p><strong>Limitations</strong></p><p>Measurement accuracy depends on sensor calibration, shunt configuration, and component tolerances. The system has not undergone comprehensive performance validation and is not intended for certified industrial or laboratory-grade measurements.</p><p><strong>License</strong></p><p>Distributed under the MIT License.</p>",
+  "creators": [
+    {
+      "name": "Cuadra, Roy",
+      "orcid": "0009-0007-0825-686X"
+    }
+  ],
+  "version": "0.1.0",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "keywords": [
+    "Internet of Things",
+    "Solar Energy",
+    "Renewable Energy",
+    "Energy Monitoring",
+    "Photovoltaic Systems",
+    "ESP8266",
+    "INA226",
+    "DS1302",
+    "Embedded Systems",
+    "WebSocket",
+    "Electrical Measurement",
+    "Power Monitoring",
+    "Energy Analytics",
+    "Open-Source Software"
+  ]
+}
