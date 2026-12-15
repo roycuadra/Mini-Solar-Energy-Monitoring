@@ -1,3 +1,9 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25221746.svg)](https://doi.org/10.5281/zenodo.25221746)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--0825--686X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0007-0825-686X)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/license/mit)
+[![Version](https://img.shields.io/badge/Version-0.1.0-blue)](https://github.com/roycuadra/Mini-Solar-Energy-Monitoring/releases)
+[![Status](https://img.shields.io/badge/Status-Experimental-orange)](https://github.com/roycuadra/Mini-Solar-Energy-Monitoring)
+
 # ⚡ Mini Solar Energy Monitoring System
 
 A real-time, embedded solar monitoring system built on ESP8266 with live WebSocket streaming, historical analytics, and an advanced browser-based dashboard.
