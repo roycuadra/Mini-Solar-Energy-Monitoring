@@ -1,23 +1,28 @@
 cff-version: 1.2.0
-message: "If you use this software in your research, please cite it as below."
+message: "If you use this software in your research, please cite it using the following metadata."
 title: "IoT-Based Mini Solar Energy Monitoring System"
 type: software
+
 authors:
   - family-names: Cuadra
     given-names: Roy
     orcid: "https://orcid.org/0009-0007-0825-686X"
-version: 0.1.0
+
+version: "0.1.0"
+date-released: 2026-12-15
+doi: "https://doi.org/10.5281/zenodo.25221746"
 license: MIT
+
 repository-code: "https://github.com/roycuadra/Mini-Solar-Energy-Monitoring"
+
 abstract: >-
   An experimental open-source solar energy monitoring
-  system based on ESP8266, INA226, and DS1302 RTC.
+  system utilizing ESP8266, INA226, and DS1302 RTC.
   The system provides real-time voltage, current, power,
-  and energy monitoring through an embedded web dashboard
-  with WebSocket communication, historical analytics,
-  and persistent energy storage. This project is under
-  active development and intended for educational,
-  research, and experimental purposes.
+  and accumulated energy monitoring through an embedded
+  web dashboard, WebSocket communication, historical
+  analytics, and persistent energy storage.
+
 keywords:
   - Internet of Things
   - Solar Energy
@@ -25,7 +30,9 @@ keywords:
   - Energy Monitoring
   - ESP8266
   - INA226
+  - DS1302
   - Embedded Systems
   - WebSocket
   - Photovoltaic Systems
-  - Real-Time Monitoring
+  - Electrical Measurement
+  - Open-Source Software
