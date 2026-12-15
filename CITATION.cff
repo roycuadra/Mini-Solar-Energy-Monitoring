@@ -10,7 +10,7 @@ authors:
 
 version: "0.1.0"
 date-released: 2026-12-15
-doi: "https://doi.org/10.5281/zenodo.25221746"
+doi: "10.5281/zenodo.25221746"
 license: MIT
 
 repository-code: "https://github.com/roycuadra/Mini-Solar-Energy-Monitoring"
